@@ -116,6 +116,7 @@
 | [StudyAtJlu_Desktop](https://github.com/RikaCelery/StudyAtJLU_Desktop) ![](https://img.shields.io/github/last-commit/RikaCelery/StudyAtJLU_Desktop?style=flat-square&label=) | 学在吉大桌面客户端 |
 | [iLearn](https://github.com/wzyyyyyyy/iLearn) ![](https://img.shields.io/github/last-commit/wzyyyyyyy/iLearn?style=flat-square&label=) | 学在吉大 WPF 客户端 (FluentUI) |
 | [iLearn](https://github.com/3297207993/iLearn) ![](https://img.shields.io/github/last-commit/3297207993/iLearn?style=flat-square&label=) | 学在吉大/课表移动端app |
+| [jlu-cpl-mockexam](https://github.com/lycatears/jlu-cpl-mockexam) ![](https://img.shields.io/github/last-commit/lycatears/jlu-cpl-mockexam?style=flat-square&label=) |《程序设计基础》上机考试模拟系统|
 
 ### 抢课与教评
 
